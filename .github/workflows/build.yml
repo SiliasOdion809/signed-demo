@@ -123,3 +123,4 @@ jobs:
           else
             cosign sign --yes "$REF"
             echo "Signed $REF"
+          fi
